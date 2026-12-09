@@ -1,7 +1,5 @@
 #!/bin/sh
 # poco x3 nfc (huaxing panel)
-# SPDX-License-Identifier: AGPL-3.0-only
-# Copyright 2026 Sxmo Contributors
 
 export SXMO_MONITOR="DSI-1"
 export SXMO_POWER_BUTTON="0:0:pm8941_pwrkey"
